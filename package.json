@@ -1,9 +1,12 @@
 {
-  "name": "mcp-substack",
+  "name": "@iflow-mcp/mcp-substack",
   "version": "0.1.0",
   "description": "MCP Server for downloading and parsing Substack posts",
   "type": "module",
   "main": "lib/index.mjs",
+  "bin": {
+    "mcp-substack": "./lib/index.mjs"
+  },
   "scripts": {
     "start": "node lib/index.mjs"
   },
